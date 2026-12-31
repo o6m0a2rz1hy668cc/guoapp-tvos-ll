@@ -26,6 +26,10 @@
 - 修复播放一会后 tvOS 屏保自动弹出：mpv 不是 AVPlayer，系统不知道在播视频；
   播放时禁止系统空闲计时器，暂停 / 停止 / 切后台时恢复。
 
+## 2.72
+
+- 同步上游核心到 Xanerix/guoapp `6a792c4`（feat(downloads): 支持下载后并行处理文件并独立设置任务数（#355））。本次仅更新 Go 核心（submodule 指针），tvOS 应用代码无改动。
+
 ## 2.71
 
 - 同步上游核心到 Xanerix/guoapp `4975a50`（feat(desktop): 支持用老板键恢复窗口时自动继续播放（#390））。本次仅更新 Go 核心（submodule 指针），tvOS 应用代码无改动。
